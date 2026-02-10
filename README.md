@@ -1,7 +1,7 @@
 # smiski screen setup
 smi = trtl.Turtle()
 smi.speed(00)
-#background
+# background
 smi.pencolor("#091708")
 smi.pensize(1000)
 smi.goto(-1000,300)
@@ -23,7 +23,7 @@ smi.goto(-1000,-400)
 smi.pendown()
 smi.forward(2000)
 
-#glow
+# glow
 smi.pensize(50)
 smi.pencolor("#1F6A18")
 smi.fillcolor("#1F6A18")
@@ -141,20 +141,21 @@ smi.circle(75)
 smi.end_fill()
 smi.penup()
 
-#eyes 1 
+# eyes right
 smi.pencolor("#1F6A18")
 smi.goto(30,60)
 smi.pensize(7)
 smi.pendown()
 smi.circle(3)
-smi.penup()
-#eyes 2
+smi.penup
+
+# eyes left 
 smi.goto(-25,90)
 smi.pendown()
 smi.circle(3)
 smi.penup()
 
-#frown?
+# frown
 smi.goto(-5,35)
 smi.pendown()
 smi.setheading(135)
