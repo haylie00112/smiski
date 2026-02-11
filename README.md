@@ -1,4 +1,6 @@
-# smiski screen setup
+
+import turtle as trtl
+
 smi = trtl.Turtle()
 smi.speed(00)
 # background
@@ -147,7 +149,7 @@ smi.goto(30,60)
 smi.pensize(7)
 smi.pendown()
 smi.circle(3)
-smi.penup
+smi.penup()
 
 # eyes left 
 smi.goto(-25,90)
@@ -238,8 +240,39 @@ while (n<=7):
     n=n+1
     test=test+10
 
+# movement
+import math
 
+# Screen setup
+wn = trtl.Screen()
+wn.tracer(0)
+
+# White dot
+dot = trtl.Turtle()
+dot.shape("circle")
+dot.color("white")
+dot.penup()
+dot.speed(0)
+
+angle = 0
+radius = 150
+
+def rotate():
+    global angle
+    
+    # Calculate circular position
+    x = radius * math.cos(math.radians(angle))
+    y = radius * math.sin(math.radians(angle))
+    
+    dot.goto(x, y)
+    
+    angle += 2   # rotation speed
+    
+    wn.update()
+    wn.ontimer(rotate, 20)
+
+rotate()
+wn.mainloop()
 
 smi.hideturtle()
-wn = trtl.Screen()
 wn.mainloop()
